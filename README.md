@@ -58,7 +58,7 @@ No ads. No tracking. No account.
 
 - **Three layouts** - list, detailed list or grid - and each kind of list remembers its own. In **Settings**, a grid shows three, four or five items in a row.
 - **Sort** by name, date, size or type, with folders kept on top.
-- **Copy, move, rename, delete and share**; create folders and text files; **pin** things to the top of a folder; **hide** what you don't want to see.
+- **Copy, move, rename, delete and share**, with the time left on a long copy; create folders and text files; **pin** things to the top of a folder; **hide** what you don't want to see.
 - **Select like One UI**: hold a file to start, tap to add more, or tick *All*. The bar at the bottom moves, copies, shares or deletes, and *More* has Copy to clipboard, Details, Rename, Add to favourites, Open with, Show in folder, Compress, Pin to top and Hide.
 - **Details** for one file or many at once: the total size including everything inside folders, what they contain, when they were changed, and which app made a file.
 - **Favourites** you can put in any order by dragging, and **Recent files** from the past week.
@@ -83,8 +83,8 @@ No ads. No tracking. No account.
 
 ### Network
 
-- **Network storage**: browse FTP, FTPS, SFTP, SMB (Windows shares and NAS boxes) and WebDAV (such as Nextcloud). Downloads and uploads carry on in the background, with their progress in a notification.
-- **FTP server**: reach the phone's files from a computer on the same Wi-Fi. Read-only unless you say otherwise, with a password or open to anyone, sharing the folder you choose.
+- **Network storage**: browse FTP, FTPS, SFTP, SMB (Windows shares and NAS boxes) and WebDAV (such as Nextcloud). Downloads and uploads carry on in the background, with their progress and the time left in a notification. Add a server by scanning its QR code.
+- **FTP server**: reach the phone's files from a computer on the same Wi-Fi. Read-only unless you say otherwise, with a password or open to anyone, sharing the folder you choose. Its address shows as a QR code too, for another phone to scan.
 
 ### View and edit
 
@@ -143,6 +143,7 @@ files, favourites and settings stay as they are.
 | Foreground service | Keeping transfers and the FTP server going when you leave the app |
 | Install apps | Installing the APKs and bundles you tap, and the app's own updates |
 | Run at startup | Scheduling the update check again after the phone restarts |
+| Camera | Scanning a server's QR code, asked for only when you tap **Scan code**. Nothing is recorded or kept |
 
 - **No ads, no analytics, no account.** There are no tracking libraries in the app.
 - **The only connection it makes on its own** is to GitHub's public API, to check for a new version.
@@ -194,6 +195,8 @@ and signed with the same key, so each one installs over the last.
 [sshj](https://github.com/hierynomus/sshj) ·
 [smbj](https://github.com/hierynomus/smbj) ·
 [OkHttp](https://square.github.io/okhttp/) ·
+[ZXing](https://github.com/zxing/zxing) ·
+[CameraX](https://developer.android.com/media/camera/camerax) ·
 [JNA](https://github.com/java-native-access/jna)
 
 RAR archives are read with RARLAB's UnRAR, built from source by the `unrar`
