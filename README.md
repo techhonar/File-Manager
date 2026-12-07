@@ -111,6 +111,7 @@ No ads. No tracking. No account.
 
 - **Your phone's file manager**: it can open folders and the Downloads notification for other apps.
 - **The file picker for other apps**: when an app asks you to choose a file, File Manager can do the choosing.
+- **Archives from other apps**: tap a ZIP, 7z or RAR in a chat or an email, pick File Manager under *Open with*, and it offers to extract it into Download.
 - **Default apps** shows which app opens folders, PDFs and the rest, and helps you change it.
 
 ### Always up to date
@@ -143,7 +144,7 @@ files, favourites and settings stay as they are.
 | Foreground service | Keeping transfers and the FTP server going when you leave the app |
 | Install apps | Installing the APKs and bundles you tap, and the app's own updates |
 | Run at startup | Scheduling the update check again after the phone restarts |
-| Camera | Scanning a server's QR code, asked for only when you tap **Scan code**. Nothing is recorded or kept |
+| Camera | Scanning a server's QR code, asked for only when you tap the scan button in **Add storage**. Nothing is recorded or kept |
 
 - **No ads, no analytics, no account.** There are no tracking libraries in the app.
 - **The only connection it makes on its own** is to GitHub's public API, to check for a new version.
