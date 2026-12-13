@@ -62,6 +62,7 @@ No ads. No tracking. No account.
 - **Select like One UI**: hold a file to start, tap to add more, or tick *All*. The bar at the bottom moves, copies, shares or deletes, and *More* has Copy to clipboard, Details, Rename, Add to favourites, Open with, Show in folder, Compress, Pin to top and Hide.
 - **Details** for one file or many at once: the total size including everything inside folders, what they contain, when they were changed, and which app made a file.
 - **Favourites** you can put in any order by dragging, and **Recent files** from the past week.
+- **Root access**, on a rooted phone (Magisk, KernelSU or APatch): turn on **Use root** in Settings and Home gets a **Root** folder that opens and changes every folder on the phone - `/data`, `/system` and other apps' `Android/data` included. There is no trash outside storage, so deleting there is permanent.
 
 ### Find anything, fast
 
