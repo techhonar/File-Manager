@@ -117,7 +117,7 @@ No ads. No tracking. No account.
 
 ### Always up to date
 
-- It checks for a new version every 10 minutes and says so in a notification that lists what changed. **Update App** in the menu downloads it and opens the installer.
+- It checks for a new version every 10 minutes and says so in a notification that lists what changed. **Update app** in **⋮ → About** downloads it and opens the installer.
 
 ## Install
 
@@ -132,7 +132,7 @@ The app is not on Google Play; every version is published here, on the [Releases
 ### Updating
 
 When a new version is out, a notification tells you what changed - tap it, or
-use **⋮ → Update App**. The new version installs over the old one, and your
+use **⋮ → About → Update app**. The new version installs over the old one, and your
 files, favourites and settings stay as they are.
 
 ## Permissions and privacy
