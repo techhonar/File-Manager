@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.webp" alt="File Manager: a fast, tidy file manager for Android with a Rust core" width="100%">
+  <img src="docs/images/banner-main.webp" alt="File Manager: a fast, tidy file manager for Android with a Rust core" width="100%">
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@ No ads. No tracking. No account.
     <td align="center"><img src="docs/images/home.webp" width="170" alt="Home: recent files, categories, storage and network"><br><sub><b>Everything on one screen</b></sub></td>
     <td align="center"><img src="docs/images/folder.webp" width="170" alt="A folder of documents, archives and installers"><br><sub><b>Folders, with icons that say what's inside</b></sub></td>
     <td align="center"><img src="docs/images/camera.webp" width="170" alt="The camera folder as a grid of photos"><br><sub><b>Grid view for photos and videos</b></sub></td>
-    <td align="center"><img src="docs/images/selection-more.webp" width="170" alt="A file selected, with the action bar and the More menu"><br><sub><b>Select and act, the One UI way</b></sub></td>
+    <td align="center"><img src="docs/images/selection-more.webp" width="170" alt="A file selected, with the action bar and the More menu"><br><sub><b>Select and act with one hand</b></sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/images/images.webp" width="170" alt="The Images category"><br><sub><b>Categories at a tap</b></sub></td>
@@ -59,7 +59,7 @@ No ads. No tracking. No account.
 - **Three layouts** - list, detailed list or grid - and each kind of list remembers its own. In **Settings**, a grid shows three, four or five items in a row.
 - **Sort** by name, date, size or type, with folders kept on top.
 - **Copy, move, rename, delete and share**, with the time left on a long copy; create folders and text files; **pin** things to the top of a folder; **hide** what you don't want to see.
-- **Select like One UI**: hold a file to start, tap to add more, or tick *All*. The bar at the bottom moves, copies, shares or deletes, and *More* has Copy to clipboard, Details, Rename, Add to favourites, Open with, Show in folder, Compress, Pin to top and Hide.
+- **Clean multi-select**: hold a file to start, tap to add more, or tick *All*. The bar at the bottom moves, copies, shares or deletes, and *More* has Copy to clipboard, Details, Rename, Add to favourites, Open with, Show in folder, Compress, Pin to top and Hide.
 - **Details** for one file or many at once: the total size including everything inside folders, what they contain, when they were changed, and which app made a file.
 - **Favourites** you can put in any order by dragging, and **Recent files** from the past week.
 - **Root access**, on a rooted phone (Magisk, KernelSU or APatch): turn on **Use root** in Settings and Home gets a **Root** folder that opens and changes every folder on the phone - `/data`, `/system` and other apps' `Android/data` included. There is no trash outside storage, so deleting there is permanent.
@@ -150,7 +150,7 @@ files, favourites and settings stay as they are.
 - **No ads, no analytics, no account.** There are no tracking libraries in the app.
 - **The only connection it makes on its own** is to GitHub's public API, to check for a new version.
 - **Network storage logins** stay on your phone.
-- **Deleted files** go to a hidden `.FileManagerTrash` folder on the phone, and are gone for good after 30 days. Files on a USB drive are deleted at once, after the app asks.
+- **Deleted files** move to Android's system trash (syncing with other apps' trash bins), and are gone for good after 30 days. Files on a USB drive are deleted at once, after the app asks.
 
 ## FAQ
 

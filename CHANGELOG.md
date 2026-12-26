@@ -331,7 +331,7 @@ commit behind each line explains why the change was made.
 
 ### New features
 
-- Rebuild the UI in the One UI design language
+- Rebuild the UI with rounded cards and collapsing titles
 
 ### Fixes
 
