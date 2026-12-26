@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.webp" alt="File Manager: a fast, tidy file manager for Android, laid out like Samsung's One UI My Files" width="100%">
+  <img src="docs/images/banner.webp" alt="File Manager: a fast, tidy file manager for Android with a Rust core" width="100%">
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@
 </p>
 
 **File Manager** is a free Android app for finding, sorting and cleaning up the
-files on your phone. It looks and works like Samsung's **My Files** - big
-titles, rounded cards, a floating action bar - on any phone with Android 11 or
+files on your phone. It is built around a clean, familiar layout - big
+titles, rounded cards, a floating action bar - for any phone with Android 11 or
 newer. The heavy work, from opening a folder of thousands of photos to
 searching the whole phone, is done by a native core written in Rust, so it
 stays quick on a phone that is full.
@@ -74,7 +74,7 @@ No ads. No tracking. No account.
 
 - **Storage** shows how much each kind of file takes, and your largest files.
 - **Duplicate finder** finds the copies of a file: the same name, the same size and the same contents.
-- **Trash** keeps deleted files for 30 days, so a mistake can be undone. A USB drive keeps none, as on Samsung's phones: the app asks, then deletes for good.
+- **Trash** keeps deleted files for 30 days, so a mistake can be undone. A USB drive keeps no trash: the app asks, then deletes for good.
 
 ### Archives and app installers
 
@@ -173,10 +173,6 @@ screen next to internal storage, and in Move and Copy.
 Open **Trash** on the home screen, select it and tap **Restore**. Files deleted
 from a USB drive can't be restored: the app says so before deleting them.
 
-**Is this made by Samsung?**
-No. It follows the look of Samsung's One UI, but it is an independent project,
-not affiliated with or endorsed by Samsung.
-
 ## Source code
 
 The app's source code is not published. Every release here is built from it
@@ -206,5 +202,4 @@ crate. Its licence lets an app use it for free, but it is not an open-source
 licence, which rules out stores that accept only open-source code.
 
 <sub>The screenshots show the app's own screens rendered from its code, over
-sample files. Samsung, One UI and Galaxy are trademarks of Samsung Electronics;
-this project is not affiliated with Samsung.</sub>
+sample files.</sub>
